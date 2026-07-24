@@ -1,0 +1,11 @@
+# Memory database (committed to git for portable agent memory)
+# .memory/memory.db is intentionally tracked — it's the shared knowledge base
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp files
+*.tmp
+_smoke_test.py
